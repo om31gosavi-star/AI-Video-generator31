@@ -1,0 +1,45 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    background-color: #05060b;
+    background-image:
+      radial-gradient(ellipse 80% 50% at 20% -10%, rgba(124, 58, 237, 0.16), transparent),
+      radial-gradient(ellipse 60% 40% at 85% 0%, rgba(37, 99, 235, 0.14), transparent);
+    background-attachment: fixed;
+    min-height: 100vh;
+  }
+}
+
+.studio-card {
+  @apply bg-[#0c101c]/90 backdrop-blur-xl border border-slate-800/80 rounded-2xl shadow-xl shadow-black/30;
+}
+
+.studio-input {
+  @apply w-full bg-[#070911] border border-slate-800 rounded-xl px-3.5 py-2.5 text-sm text-slate-100 placeholder-slate-500 focus:outline-none focus:border-violet-500/70 focus:ring-2 focus:ring-violet-500/20 transition-all;
+}
+
+.studio-btn-primary {
+  @apply inline-flex items-center justify-center gap-2 rounded-xl px-4 py-2.5 text-sm font-semibold text-white bg-gradient-to-r from-violet-600 via-indigo-600 to-blue-600 hover:from-violet-500 hover:via-indigo-500 hover:to-blue-500 shadow-lg shadow-violet-600/25 disabled:opacity-50 disabled:cursor-not-allowed transition-all active:scale-[0.99];
+}
+
+.studio-btn-secondary {
+  @apply inline-flex items-center justify-center gap-2 rounded-xl px-4 py-2.5 text-sm font-medium text-slate-200 bg-slate-800/70 hover:bg-slate-700/80 border border-slate-700/70 disabled:opacity-50 disabled:cursor-not-allowed transition-all;
+}
+
+::-webkit-scrollbar {
+  width: 7px;
+  height: 7px;
+}
+::-webkit-scrollbar-track {
+  background: #070911;
+}
+::-webkit-scrollbar-thumb {
+  background: #1e293b;
+  border-radius: 9999px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #334155;
+}
